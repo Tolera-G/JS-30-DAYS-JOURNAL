@@ -1,5 +1,6 @@
-function double(n) {
-  return n * 2;
-}
+let button = document.getElementById("changeButton");
+let paragraph = document.getElementById("message");
 
-console.log(double(4)); // Outputs: 8
+button.addEventListener("click", function(){
+  paragraph.textContent="The text has changed";
+});
