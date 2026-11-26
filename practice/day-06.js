@@ -6,7 +6,7 @@
  let index=0;
 
 let button = document.getElementById("changeButton");
-let paragraph = document.querySelector("#message");
+let paragraph = document.getElementById("message");
 
 button.addEventListener("click", function(){
   paragraph.textContent=messages[index];
