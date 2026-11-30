@@ -30,6 +30,17 @@ button2.addEventListener("click", function(){
         let double = number * 2;
 
         paragraph2.textContent = "Double: " + double;
+
+        // Remove previous classes
+paragraph2.classList.remove("good");
+paragraph2.classList.remove("bad");
+
+// Apply the correct class
+if (number >= 10) {
+    paragraph2.classList.add("good");
+} else {
+    paragraph2.classList.add("bad");
+}
     }
 
 });
