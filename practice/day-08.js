@@ -37,3 +37,7 @@ let courses = [
      console.log(courses[count]);
      count++;
  }
+ //for loop to print each course with its position number.
+  for(let i=0; i<courses.length; i++ ){
+    console.log(`${i+i}.${courses[i]}`);
+  }
