@@ -51,3 +51,11 @@ for (let i = 0; i < marks.length; i++) {
     sum += marks[i];
 }
 console.log("Sum:", sum);
+ //highest mark
+ let highestMark = marks[0];
+ for (let i = 1; i < marks.length; i++) {
+     if (marks[i] > highestMark) {  
+        highestMark = marks[i];
+        }
+    }
+    console.log("Highest mark:", highestMark);
