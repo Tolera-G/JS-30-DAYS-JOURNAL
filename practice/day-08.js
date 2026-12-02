@@ -32,3 +32,8 @@ let courses = [
  for(const course of courses){
      console.log(course);
  }
+ let count=0;
+ while(count<courses.length){
+     console.log(courses[count]);
+     count++;
+ }
