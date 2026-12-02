@@ -21,7 +21,7 @@ console.log(courses.length);
 
  for(let i=0; i<courses.length; i++){
      console.log(courses[i]);
- }*/
+ }
 let courses = [
     "HTML",
     "CSS",
@@ -40,4 +40,14 @@ let courses = [
  //for loop to print each course with its position number.
   for(let i=0; i<courses.length; i++ ){
     console.log(`${i+i}.${courses[i]}`);
-  }
+  }*/
+  //Loops without helpers.
+//summ of all idexes
+const marks = [72, 85, 40, 91, 58];
+
+let sum = 0;
+
+for (let i = 0; i < marks.length; i++) {
+    sum += marks[i];
+}
+console.log("Sum:", sum);
