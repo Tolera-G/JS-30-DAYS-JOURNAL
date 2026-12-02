@@ -16,8 +16,12 @@ courses.push("PHP");
 courses.unshift("C++");
 courses.pop();
 
-console.log(courses.length);*/
+console.log(courses.length);
 //Execise 2: Three loops, one job.
+
+ for(let i=0; i<courses.length; i++){
+     console.log(courses[i]);
+ }*/
 let courses = [
     "HTML",
     "CSS",
@@ -25,6 +29,6 @@ let courses = [
     "Java",
     "Python"
 ];
- for(let i=0; i<courses.length; i++){
-     console.log(courses[i]);
+ for(const course of courses){
+     console.log(course);
  }
