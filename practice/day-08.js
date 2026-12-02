@@ -1,4 +1,4 @@
-
+/*
 //Exercise 1: Array basics.
 
 let courses = [
@@ -16,4 +16,15 @@ courses.push("PHP");
 courses.unshift("C++");
 courses.pop();
 
-console.log(courses.length);
+console.log(courses.length);*/
+//Execise 2: Three loops, one job.
+let courses = [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Java",
+    "Python"
+];
+ for(let i=0; i<courses.length; i++){
+     console.log(courses[i]);
+ }
