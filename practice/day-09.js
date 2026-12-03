@@ -33,3 +33,16 @@ let third={
 console.log(first===second);
 console.log(first===third);
 console.log(clone.name);
+
+let users = {
+  name: "Tolera"
+};
+
+let permissions = {
+  canEdit: true,
+  canDelete: false
+};
+
+Object.assign(users, permissions);
+
+console.log(users);
