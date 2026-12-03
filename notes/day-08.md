@@ -93,3 +93,18 @@ console.log("Highest mark:", highest);
 **Output:**
 - Sum: `346`
 - Highest mark: `91`
+
+## 3. Important Takeaways
+
+1. Arrays help organize multiple values.
+2. Indexes start at zero, not one.
+3. Loops help avoid repeating the same code manually.
+4. A `for` loop provides the index, while `for...of` provides the item.
+5. Variables declared before a loop can store results and update during each iteration.
+6. Always ensure loops have a way to stop.
+
+## 4. Day 08 Summary
+
+Today I learned how to store, access, modify, and process array items using loops. I also practiced calculating values from an array without relying on built-in helper methods.
+
+**Next:** Continue practicing loops and learn how to use them with conditions and arrays in real JavaScript tasks.
