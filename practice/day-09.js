@@ -25,6 +25,11 @@ let second= first;
 let third={
     score: 100
 };
+ let clone = {};
+ for (let key in user){
+    clone[name]=user[name];
+ }
 
 console.log(first===second);
 console.log(first===third);
+console.log(clone.name);
