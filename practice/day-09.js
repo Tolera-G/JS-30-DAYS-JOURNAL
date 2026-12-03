@@ -16,3 +16,15 @@ let user = {
 let admin=user;
 admin.name="Abeni";
 console.log(user.name);
+//Comparing Objects
+let first= {
+    score: 100
+};
+let second= first;
+
+let third={
+    score: 100
+};
+
+console.log(first===second);
+console.log(first===third);
