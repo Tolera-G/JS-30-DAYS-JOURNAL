@@ -11,3 +11,9 @@
  });
 
  console.log(passedMarks);
+
+ const foundMark=marks.find(mark=> {
+    return mark===45;
+ });
+
+ console.log(foundMark);
