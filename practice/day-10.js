@@ -30,3 +30,8 @@ const studentNames = students.map(student => {
 });
 
 console.log(studentNames);
+ 
+const StudentsAbove60= students.filter(student => {
+    return student.score>=60;
+});
+console.log(StudentsAbove60);
