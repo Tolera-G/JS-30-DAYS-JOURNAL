@@ -5,3 +5,9 @@
 
  return mark+2});
  console.log(add);
+
+ const passedMarks=marks.filter(mark=> {
+    return mark>=50;
+ });
+
+ console.log(passedMarks);
