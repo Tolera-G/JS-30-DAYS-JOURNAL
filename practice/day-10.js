@@ -35,3 +35,8 @@ const StudentsAbove60= students.filter(student => {
     return student.score>=60;
 });
 console.log(StudentsAbove60);
+//pratice find() in objects
+ const foundStudents=students.find(student=> {
+    return student.name==="Sare";
+ });
+ console.log(foundStudents);
