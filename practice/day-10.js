@@ -1,5 +1,5 @@
 //Exercise-1: Numbers
- const marks=[45, 67, 89, 90, 100, 34, 56, 78, 88, 99];
+ const marks=[45, 67, 89, 90, 100, 234, 56, 78, 188, 99];
 
  const add=marks.map(mark =>{
 
@@ -39,4 +39,8 @@ console.log(StudentsAbove60);
  const foundStudents=students.find(student=> {
     return student.name==="Sare";
  });
+ //Exercise-3: Prediction Challenge
  console.log(foundStudents);
+ console.log(marks.filter(m => m > 100));//234,188
+ console.log(marks.find(m => m > 100));//234
+ console.log(marks.map(m => m > 50));//[67, 89, 90, 100, 234, 56, 78, 188, 99]
