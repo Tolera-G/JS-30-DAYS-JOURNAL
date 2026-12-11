@@ -178,3 +178,67 @@ console.log(fruits); // ["Apple", "Banana"]
 
 ---
 
+## 5. `some()` vs `every()`
+
+Both methods check whether array elements satisfy a given condition and return a Boolean (`true` or `false`).
+
+### `some()`
+
+Checks whether **at least one element** satisfies the condition.
+
+```javascript
+const scores = [40, 60, 30];
+
+console.log(scores.some(score => score >= 50));
+// true
+```
+
+### `every()`
+
+Checks whether **all elements** satisfy the condition.
+
+```javascript
+const scores = [40, 60, 30];
+
+console.log(scores.every(score => score >= 50));
+// false
+```
+
+### Important: Empty arrays
+
+```javascript
+[].some(x => x > 10);  // false
+
+[].every(x => x > 10); // true
+```
+
+Why?
+
+- `some()` returns `false` because no element satisfies the condition.
+- `every()` returns `true` because there is no element that violates the condition.
+
+This behavior is intentional in JavaScript.
+
+| Feature | `some()` | `every()` |
+|---|---|---|
+| Checks | At least one | All elements |
+| Returns | Boolean | Boolean |
+| Empty array | `false` | `true` |
+
+---
+
+## Final Quick Revision
+
+| Method / Concept | Key takeaway |
+|---|---|
+| `reduce()` | Combines elements into one accumulated result. |
+| `sort()` | Sorts elements; provide a compare function for numerical sorting. |
+| Negative compare result | `a` comes before `b`. |
+| Zero compare result | Elements are treated as equal. |
+| Positive compare result | `a` comes after `b`. |
+| `slice()` | Extracts elements without modifying the original. |
+| `splice()` | Adds, removes, or replaces elements in the original. |
+| `some()` | Returns `true` if at least one element matches. |
+| `every()` | Returns `true` if all elements match. |
+| Empty `some()` | Returns `false`. |
+| Empty `every()` | Returns `true`. |
