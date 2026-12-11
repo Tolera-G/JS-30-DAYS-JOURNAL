@@ -140,3 +140,41 @@ Its return values have three meanings:
 - `b - a` → Descending order (largest to smallest).
 
 ---
+
+## 4. `slice()` vs `splice()`
+
+Both methods work with portions of arrays, but they behave differently.
+
+| Feature | `slice()` | `splice()` |
+|---|---|---|
+| Purpose | Extract a portion | Add, remove, or replace elements |
+| Changes original array? | No | Yes |
+| Returns | A new array | An array of removed elements |
+
+### `slice()` example
+
+```javascript
+const fruits = ["Apple", "Mango", "Banana"];
+
+const selected = fruits.slice(0, 2);
+
+console.log(selected); // ["Apple", "Mango"]
+console.log(fruits);   // Original unchanged
+```
+
+### `splice()` example
+
+```javascript
+const fruits = ["Apple", "Mango", "Banana"];
+
+fruits.splice(1, 1);
+
+console.log(fruits); // ["Apple", "Banana"]
+```
+
+**Remember:**
+- `slice()` = Copy a portion without changing the original.
+- `splice()` = Modify the original array.
+
+---
+
