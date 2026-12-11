@@ -24,3 +24,37 @@ console.log(total); // 60
 **Remember:** The initial value (`0`) is the starting accumulator.
 
 ---
+
+## 2. `sort()` — Why Numbers Sometimes Sort Incorrectly
+
+By default, `sort()` converts array elements into strings and compares them alphabetically (lexicographically), rather than numerically.
+
+For example:
+
+```javascript
+const numbers = [10, 9, 100];
+
+numbers.sort();
+
+console.log(numbers);
+// [10, 100, 9]
+```
+
+This happens because string comparison considers the characters from left to right.
+
+**Solution:** Provide a comparison function.
+
+```javascript
+numbers.sort((a, b) => a - b);
+
+console.log(numbers);
+// [9, 10, 100]
+```
+
+For descending order:
+
+```javascript
+numbers.sort((a, b) => b - a);
+```
+
+---
