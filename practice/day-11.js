@@ -5,3 +5,9 @@ const sum = nums.reduce((acc, current) => {
 }, 0);
 
 console.log(sum); // 108
+//Get the largest number using reduce()
+const largest = nums.reduce((acc, current) => {
+  return current > acc ? current : acc;
+}, 0);
+
+console.log(largest); // 42
