@@ -11,3 +11,7 @@ const largest = nums.reduce((acc, current) => {
 }, 0);
 
 console.log(largest); // 42
+//Exercise 2: Plain .sort() method
+const numss=[100, 25, 9, 100, 3];
+ numss.sort();
+ console.log(numss);
