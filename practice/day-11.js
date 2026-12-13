@@ -18,3 +18,7 @@ const numss=[100, 25, 9, 100, 3];
  //Sort from smallest to largest
  numss.sort((a, b)=>a-b);
  console.log(numss);
+//Sort from largest to smallest
+nums.sort((a, b) => b - a);
+
+console.log(nums);
