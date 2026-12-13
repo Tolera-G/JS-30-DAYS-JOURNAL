@@ -39,3 +39,9 @@ console.log(allPassing); // false
 const hasNinety = scores.includes(90);
 
 console.log(hasNinety); // true
+//Task 4 — Test all three with an empty array
+const emptyScores = [];
+
+console.log(emptyScores.some(score => score < 50));
+console.log(emptyScores.every(score => score >= 50));
+console.log(emptyScores.includes(90));
