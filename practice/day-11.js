@@ -22,3 +22,8 @@ const numss=[100, 25, 9, 100, 3];
 nums.sort((a, b) => b - a);
 
 console.log(nums);
+//Make a sorted copy without changing the original
+const number=[100,25,9,1000,3];
+const sortedNums=number.slice().sort((a,b) => a-b);
+
+console.log(sortedNums);
