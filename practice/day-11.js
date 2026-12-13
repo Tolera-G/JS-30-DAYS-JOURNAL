@@ -31,3 +31,7 @@ console.log(sortedNums);
 const scores = [72, 55, 38, 90];
 const hasFail=scores.some()(score=> score<50);
 console.log(hasFail);
+//includes(): Does the array contain 90?
+const hasNinety = scores.includes(90);
+
+console.log(hasNinety); // true
