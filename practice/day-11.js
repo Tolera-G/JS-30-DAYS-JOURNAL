@@ -31,6 +31,10 @@ console.log(sortedNums);
 const scores = [72, 55, 38, 90];
 const hasFail=scores.some()(score=> score<50);
 console.log(hasFail);
+//every(); Are all scores passing?
+const allPassing = scores.every(score => score >= 50);
+
+console.log(allPassing); // false
 //includes(): Does the array contain 90?
 const hasNinety = scores.includes(90);
 
