@@ -27,3 +27,7 @@ const number=[100,25,9,1000,3];
 const sortedNums=number.slice().sort((a,b) => a-b);
 
 console.log(sortedNums);
+//some(): Is there any failing score?
+const scores = [72, 55, 38, 90];
+const hasFail=scores.some()(score=> score<50);
+console.log(hasFail);
