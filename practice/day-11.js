@@ -15,3 +15,6 @@ console.log(largest); // 42
 const numss=[100, 25, 9, 100, 3];
  numss.sort();
  console.log(numss);
+ //Sort from smallest to largest
+ numss.sort((a, b)=>a-b);
+ console.log(numss);
